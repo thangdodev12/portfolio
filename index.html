@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do Xuan Thang – Portfolio</title>
+<meta name="description" content="Portfolio of Do Xuan Thang: Senior Frontend & AI Engineer, and Senior Full-Stack, Java Backend & AI Engineer.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f8fb,#0b0d12);--card:light-dark(#fff,#151922);--line:light-dark(#dfe3ee,#232938);--tx:light-dark(#14171f,#e8ebf2);--mut:light-dark(#566074,#9aa3b5);--a:light-dark(#3b5bdb,#7c9cff)}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;display:grid;place-items:center;padding:32px 20px;background:var(--bg);color:var(--tx);font:16px/1.6 Inter,system-ui,-apple-system,sans-serif}
+main{max-width:860px;width:100%}
+h1{font-size:clamp(32px,6vw,52px);letter-spacing:-.03em;line-height:1.1}
+p.lead{color:var(--mut);margin:12px 0 32px;max-width:56ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:18px}
+a.card{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .25s,border-color .25s}
+a.card:hover,a.card:focus-visible{transform:translateY(-4px);border-color:var(--a);outline:none}
+a.card small{font:600 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--a)}
+a.card h2{font-size:22px;margin:12px 0 8px;letter-spacing:-.01em}
+a.card p{color:var(--mut);font-size:15px}
+a.card span{display:inline-block;margin-top:16px;font-weight:600;color:var(--a)}
+@media(prefers-reduced-motion:reduce){a.card{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Do Xuan Thang</h1>
+  <p class="lead">Senior software engineer with 10+ years of experience, based in Ho Chi Minh City. Choose the portfolio that fits the role.</p>
+  <div class="grid">
+    <a class="card" href="FE/">
+      <small>Frontend &amp; AI</small>
+      <h2>Senior Frontend Engineer</h2>
+      <p>React, TypeScript, design systems, accessibility and AI-assisted engineering.</p>
+      <span>View portfolio →</span>
+    </a>
+    <a class="card" href="FullStack/">
+      <small>Full-stack, Java &amp; AI</small>
+      <h2>Senior Full-Stack Engineer</h2>
+      <p>Java and Spring Boot microservices, Node.js, AWS, and spec-driven AI workflows.</p>
+      <span>View portfolio →</span>
+    </a>
+  </div>
+</main>
+</body>
+</html>
